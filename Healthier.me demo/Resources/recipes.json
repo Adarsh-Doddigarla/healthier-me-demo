@@ -1,0 +1,653 @@
+[
+  {
+    "id": "pesarattu-andhra",
+    "name": "Pesarattu",
+    "localName": "పెసరట్టు",
+    "region": "andhraPradesh",
+    "mealType": "breakfast",
+    "dietType": "vegan",
+    "prepTimeMinutes": 30,
+    "servings": 2,
+    "calories": 340,
+    "protein": 16.0,
+    "carbs": 54.0,
+    "fat": 6.0,
+    "fiber": 10.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Green Moong Dal", "quantity": 1.0, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-002", "name": "Green Chillies", "quantity": 2.0, "unit": "whole", "category": "vegetablesGreens" },
+      { "id": "ing-003", "name": "Ginger", "quantity": 0.5, "unit": "inch", "category": "spicesMasalas" },
+      { "id": "ing-004", "name": "Oil", "quantity": 2.0, "unit": "tsp", "category": "oilsCondiments" },
+      { "id": "ing-005", "name": "Salt", "quantity": 0.5, "unit": "tsp", "category": "spicesMasalas" }
+    ],
+    "steps": [
+      "Soak green moong dal for 4 hours and drain well.",
+      "Blend the dal with chillies, ginger, salt, and a little water into a pourable batter.",
+      "Spread on a hot tawa, drizzle oil, and cook on both sides until crisp."
+    ],
+    "tags": ["high-protein", "gluten-free", "quick"],
+    "allergenTags": [],
+    "imageName": "pesarattu",
+    "description": "A protein-rich Andhra crepe made with whole green gram and served hot with chutney."
+  },
+  {
+    "id": "ragi-dosa-telangana",
+    "name": "Ragi Dosa",
+    "localName": null,
+    "region": "telangana",
+    "mealType": "breakfast",
+    "dietType": "vegan",
+    "prepTimeMinutes": 20,
+    "servings": 2,
+    "calories": 300,
+    "protein": 8.0,
+    "carbs": 52.0,
+    "fat": 6.0,
+    "fiber": 6.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Ragi Flour", "quantity": 1.0, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Rice Flour", "quantity": 0.25, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-003", "name": "Onion", "quantity": 0.5, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Cumin Seeds", "quantity": 1.0, "unit": "tsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Oil", "quantity": 2.0, "unit": "tsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Whisk ragi flour, rice flour, cumin, and salt with water into a thin batter.",
+      "Stir in chopped onion and rest the batter for 10 minutes.",
+      "Pour onto a hot tawa and cook with a little oil until the dosa turns crisp."
+    ],
+    "tags": ["millet", "fiber-rich", "quick"],
+    "allergenTags": ["gluten"],
+    "imageName": "ragi_dosa",
+    "description": "A light Telangana-style millet dosa that is earthy, crisp, and easy to make on busy mornings."
+  },
+  {
+    "id": "ven-pongal-tamil-nadu",
+    "name": "Ven Pongal",
+    "localName": "வெண் பொங்கல்",
+    "region": "tamilNadu",
+    "mealType": "breakfast",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 35,
+    "servings": 2,
+    "calories": 520,
+    "protein": 14.0,
+    "carbs": 78.0,
+    "fat": 16.0,
+    "fiber": 6.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Raw Rice", "quantity": 0.75, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Yellow Moong Dal", "quantity": 0.25, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-003", "name": "Ghee", "quantity": 2.0, "unit": "tbsp", "category": "dairyEggs" },
+      { "id": "ing-004", "name": "Black Pepper", "quantity": 1.0, "unit": "tsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Cashews", "quantity": 10.0, "unit": "whole", "category": "other" }
+    ],
+    "steps": [
+      "Roast moong dal lightly, then pressure cook it with rice until soft.",
+      "Mash the cooked mixture and season with ghee, pepper, cumin, ginger, and cashews.",
+      "Serve warm with coconut chutney or sambar."
+    ],
+    "tags": ["comfort-food", "festival", "soft"],
+    "allergenTags": ["dairy", "treeNuts"],
+    "imageName": "ven_pongal",
+    "description": "Classic Tamil comfort food made from rice and moong dal, finished with fragrant ghee and pepper."
+  },
+  {
+    "id": "idli-sambar-tamil-nadu",
+    "name": "Idli with Sambar",
+    "localName": "இட்லி",
+    "region": "tamilNadu",
+    "mealType": "breakfast",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 40,
+    "servings": 2,
+    "calories": 360,
+    "protein": 12.0,
+    "carbs": 62.0,
+    "fat": 6.0,
+    "fiber": 7.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Idli Batter", "quantity": 3.0, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Toor Dal", "quantity": 0.25, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-003", "name": "Mixed Vegetables", "quantity": 1.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Sambar Powder", "quantity": 1.0, "unit": "tbsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Tamarind", "quantity": 1.0, "unit": "tbsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Steam idlis using fermented batter until soft and fluffy.",
+      "Cook toor dal and vegetables, then simmer with tamarind and sambar powder.",
+      "Serve the hot idlis with a bowl of sambar."
+    ],
+    "tags": ["fermented", "light", "classic"],
+    "allergenTags": ["gluten"],
+    "imageName": "idli_sambar",
+    "description": "Soft fermented idlis paired with a light lentil-vegetable sambar for a balanced breakfast."
+  },
+  {
+    "id": "egg-appam-stew-telangana",
+    "name": "Egg Appam with Vegetable Stew",
+    "localName": null,
+    "region": "telangana",
+    "mealType": "breakfast",
+    "dietType": "eggVegetarian",
+    "prepTimeMinutes": 30,
+    "servings": 2,
+    "calories": 420,
+    "protein": 18.0,
+    "carbs": 48.0,
+    "fat": 16.0,
+    "fiber": 5.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Appam Batter", "quantity": 2.0, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Eggs", "quantity": 2.0, "unit": "whole", "category": "dairyEggs" },
+      { "id": "ing-003", "name": "Coconut Milk", "quantity": 1.0, "unit": "cup", "category": "other" },
+      { "id": "ing-004", "name": "Carrot", "quantity": 0.5, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-005", "name": "Green Peas", "quantity": 0.5, "unit": "cup", "category": "vegetablesGreens" }
+    ],
+    "steps": [
+      "Cook appams in an appam pan until the edges are lacy and the center stays soft.",
+      "Simmer vegetables in coconut milk with ginger, curry leaves, and mild spices.",
+      "Top each appam with a cooked egg and serve with the stew."
+    ],
+    "tags": ["egg-based", "balanced", "weekend"],
+    "allergenTags": ["eggs"],
+    "imageName": "egg_appam_stew",
+    "description": "Soft bowl-shaped appams served with a mild coconut vegetable stew and topped with egg."
+  },
+  {
+    "id": "andhra-pappu-annam",
+    "name": "Andhra Pappu Annam",
+    "localName": "పప్పు అన్నం",
+    "region": "andhraPradesh",
+    "mealType": "lunch",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 35,
+    "servings": 2,
+    "calories": 620,
+    "protein": 20.0,
+    "carbs": 98.0,
+    "fat": 14.0,
+    "fiber": 10.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Toor Dal", "quantity": 0.75, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-002", "name": "Raw Rice", "quantity": 1.0, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-003", "name": "Tomato", "quantity": 1.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Ghee", "quantity": 1.0, "unit": "tbsp", "category": "dairyEggs" },
+      { "id": "ing-005", "name": "Green Chillies", "quantity": 2.0, "unit": "whole", "category": "vegetablesGreens" }
+    ],
+    "steps": [
+      "Pressure cook the dal with tomatoes, turmeric, and chillies until soft.",
+      "Cook rice separately until fluffy.",
+      "Mix the pappu with hot rice, finish with ghee, and serve with pickle."
+    ],
+    "tags": ["comfort-food", "protein", "daily-meal"],
+    "allergenTags": ["dairy"],
+    "imageName": "andhra_pappu_annam",
+    "description": "A simple Andhra staple of soft cooked dal and rice, finished with ghee for depth and comfort."
+  },
+  {
+    "id": "sambar-rice-tamil-nadu",
+    "name": "Sambar Rice",
+    "localName": "சாம்பார் சாதம்",
+    "region": "tamilNadu",
+    "mealType": "lunch",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 45,
+    "servings": 2,
+    "calories": 560,
+    "protein": 16.0,
+    "carbs": 88.0,
+    "fat": 14.0,
+    "fiber": 9.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Raw Rice", "quantity": 1.0, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Toor Dal", "quantity": 0.5, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-003", "name": "Mixed Vegetables", "quantity": 1.5, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Sambar Powder", "quantity": 1.5, "unit": "tbsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Sesame Oil", "quantity": 1.0, "unit": "tbsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Cook rice and dal together until soft.",
+      "Cook vegetables and simmer with tamarind, sambar powder, and the cooked rice-dal mix.",
+      "Finish with a tempering of mustard seeds, curry leaves, and sesame oil."
+    ],
+    "tags": ["one-pot", "balanced", "lunchbox"],
+    "allergenTags": [],
+    "imageName": "sambar_rice",
+    "description": "A hearty Tamil one-pot meal where rice, dal, and vegetables soak up the flavor of sambar spices."
+  },
+  {
+    "id": "gongura-chicken-andhra",
+    "name": "Gongura Chicken",
+    "localName": null,
+    "region": "andhraPradesh",
+    "mealType": "lunch",
+    "dietType": "nonVegetarian",
+    "prepTimeMinutes": 55,
+    "servings": 2,
+    "calories": 540,
+    "protein": 44.0,
+    "carbs": 10.0,
+    "fat": 34.0,
+    "fiber": 4.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Chicken", "quantity": 500.0, "unit": "g", "category": "meatPoultry" },
+      { "id": "ing-002", "name": "Gongura Leaves", "quantity": 3.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-003", "name": "Onion", "quantity": 1.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Ginger Garlic Paste", "quantity": 1.0, "unit": "tbsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Oil", "quantity": 1.5, "unit": "tbsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Sear the chicken with onion, ginger garlic paste, and spices until lightly browned.",
+      "Cook gongura leaves separately until wilted, then blend to a coarse paste.",
+      "Simmer the chicken with the gongura paste until thick and tangy."
+    ],
+    "tags": ["spicy", "high-protein", "regional-specialty"],
+    "allergenTags": [],
+    "imageName": "gongura_chicken",
+    "description": "A signature Andhra chicken curry finished with tangy gongura leaves for a bold, savory lunch."
+  },
+  {
+    "id": "millet-curd-rice-telangana",
+    "name": "Little Millet Curd Rice",
+    "localName": null,
+    "region": "telangana",
+    "mealType": "lunch",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 25,
+    "servings": 2,
+    "calories": 420,
+    "protein": 14.0,
+    "carbs": 58.0,
+    "fat": 14.0,
+    "fiber": 7.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Little Millet", "quantity": 1.0, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Curd", "quantity": 1.25, "unit": "cup", "category": "dairyEggs" },
+      { "id": "ing-003", "name": "Milk", "quantity": 0.25, "unit": "cup", "category": "dairyEggs" },
+      { "id": "ing-004", "name": "Pomegranate", "quantity": 0.25, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-005", "name": "Ginger", "quantity": 1.0, "unit": "tsp", "category": "spicesMasalas" }
+    ],
+    "steps": [
+      "Cook the millet until soft and cool slightly.",
+      "Mix with curd, milk, salt, and grated ginger.",
+      "Finish with a tempering and garnish with pomegranate before serving."
+    ],
+    "tags": ["cooling", "gut-friendly", "millet"],
+    "allergenTags": ["dairy"],
+    "imageName": "millet_curd_rice",
+    "description": "A lighter Telangana-inspired curd rice that swaps white rice for little millet and stays refreshing."
+  },
+  {
+    "id": "vegetable-kurma-parotta-tamil-nadu",
+    "name": "Vegetable Kurma with Parotta",
+    "localName": null,
+    "region": "tamilNadu",
+    "mealType": "lunch",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 60,
+    "servings": 2,
+    "calories": 760,
+    "protein": 18.0,
+    "carbs": 86.0,
+    "fat": 36.0,
+    "fiber": 9.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Parotta", "quantity": 4.0, "unit": "whole", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Mixed Vegetables", "quantity": 2.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-003", "name": "Coconut", "quantity": 0.5, "unit": "cup", "category": "other" },
+      { "id": "ing-004", "name": "Poppy Seeds", "quantity": 1.0, "unit": "tsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Oil", "quantity": 1.0, "unit": "tbsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Cook the vegetables until tender with onion, tomato, and spices.",
+      "Blend coconut and poppy seeds, then stir into the kurma and simmer until rich.",
+      "Serve hot with flaky parotta."
+    ],
+    "tags": ["restaurant-style", "weekend", "rich"],
+    "allergenTags": ["gluten"],
+    "imageName": "veg_kurma_parotta",
+    "description": "A popular Tamil meal pairing soft parotta with a creamy vegetable kurma scented with coconut."
+  },
+  {
+    "id": "keerai-kootu-tamil-nadu",
+    "name": "Keerai Kootu",
+    "localName": null,
+    "region": "tamilNadu",
+    "mealType": "lunch",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 30,
+    "servings": 2,
+    "calories": 320,
+    "protein": 15.0,
+    "carbs": 34.0,
+    "fat": 12.0,
+    "fiber": 11.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Spinach", "quantity": 4.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-002", "name": "Moong Dal", "quantity": 0.5, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-003", "name": "Coconut", "quantity": 0.25, "unit": "cup", "category": "other" },
+      { "id": "ing-004", "name": "Cumin Seeds", "quantity": 1.0, "unit": "tsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Oil", "quantity": 2.0, "unit": "tsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Cook moong dal until soft but not mushy.",
+      "Simmer chopped greens with the dal and a coconut-cumin paste.",
+      "Season with mustard seeds and curry leaves before serving."
+    ],
+    "tags": ["leafy-greens", "protein", "simple"],
+    "allergenTags": [],
+    "imageName": "keerai_kootu",
+    "description": "A nourishing Tamil side of greens and lentils that turns into a light yet satisfying lunch with rice."
+  },
+  {
+    "id": "tomato-rasam-rice-andhra",
+    "name": "Tomato Rasam with Rice",
+    "localName": null,
+    "region": "andhraPradesh",
+    "mealType": "lunch",
+    "dietType": "vegan",
+    "prepTimeMinutes": 25,
+    "servings": 2,
+    "calories": 380,
+    "protein": 8.0,
+    "carbs": 72.0,
+    "fat": 6.0,
+    "fiber": 5.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Raw Rice", "quantity": 1.0, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Tomato", "quantity": 2.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-003", "name": "Tamarind", "quantity": 1.0, "unit": "tbsp", "category": "oilsCondiments" },
+      { "id": "ing-004", "name": "Rasam Powder", "quantity": 2.0, "unit": "tsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Garlic", "quantity": 4.0, "unit": "clove", "category": "spicesMasalas" }
+    ],
+    "steps": [
+      "Cook rice until fluffy and keep warm.",
+      "Simmer tomatoes, tamarind, garlic, and rasam powder in water until fragrant.",
+      "Temper with mustard seeds and curry leaves and serve over rice."
+    ],
+    "tags": ["light", "soupy", "digestive"],
+    "allergenTags": [],
+    "imageName": "tomato_rasam_rice",
+    "description": "A light Andhra-style tomato rasam served with rice, ideal for days when you want something gentle."
+  },
+  {
+    "id": "bisi-bele-bath-tamil-nadu",
+    "name": "Bisi Bele Bath",
+    "localName": null,
+    "region": "tamilNadu",
+    "mealType": "dinner",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 50,
+    "servings": 2,
+    "calories": 600,
+    "protein": 18.0,
+    "carbs": 96.0,
+    "fat": 16.0,
+    "fiber": 10.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Raw Rice", "quantity": 0.75, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Toor Dal", "quantity": 0.5, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-003", "name": "Mixed Vegetables", "quantity": 1.5, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Bisi Bele Bath Powder", "quantity": 1.5, "unit": "tbsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Ghee", "quantity": 1.0, "unit": "tbsp", "category": "dairyEggs" }
+    ],
+    "steps": [
+      "Cook rice and dal until very soft.",
+      "Cook vegetables separately and combine them with tamarind and spice powder.",
+      "Stir everything together, simmer until thick, and finish with ghee."
+    ],
+    "tags": ["one-pot", "comfort-food", "spiced"],
+    "allergenTags": ["dairy"],
+    "imageName": "bisi_bele_bath",
+    "description": "A warm spiced rice and lentil dish loaded with vegetables, perfect for a filling South Indian dinner."
+  },
+  {
+    "id": "lemon-seviyyan-upma-telangana",
+    "name": "Lemon Seviyyan Upma",
+    "localName": null,
+    "region": "telangana",
+    "mealType": "dinner",
+    "dietType": "vegan",
+    "prepTimeMinutes": 20,
+    "servings": 2,
+    "calories": 340,
+    "protein": 8.0,
+    "carbs": 54.0,
+    "fat": 10.0,
+    "fiber": 4.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Roasted Vermicelli", "quantity": 1.5, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Lemon Juice", "quantity": 2.0, "unit": "tbsp", "category": "oilsCondiments" },
+      { "id": "ing-003", "name": "Peanuts", "quantity": 2.0, "unit": "tbsp", "category": "other" },
+      { "id": "ing-004", "name": "Green Chillies", "quantity": 2.0, "unit": "whole", "category": "vegetablesGreens" },
+      { "id": "ing-005", "name": "Oil", "quantity": 2.0, "unit": "tsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Toast the vermicelli lightly if needed and keep aside.",
+      "Temper mustard seeds, peanuts, chillies, and curry leaves in oil.",
+      "Add water, cook the vermicelli until soft, and finish with lemon juice."
+    ],
+    "tags": ["quick", "weeknight", "tangy"],
+    "allergenTags": ["gluten", "peanuts"],
+    "imageName": "lemon_seviyyan_upma",
+    "description": "A quick Telangana-style vermicelli upma brightened with lemon and tempered peanuts."
+  },
+  {
+    "id": "kodi-pulusu-andhra",
+    "name": "Kodi Pulusu",
+    "localName": null,
+    "region": "andhraPradesh",
+    "mealType": "dinner",
+    "dietType": "nonVegetarian",
+    "prepTimeMinutes": 60,
+    "servings": 2,
+    "calories": 580,
+    "protein": 42.0,
+    "carbs": 14.0,
+    "fat": 36.0,
+    "fiber": 3.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Chicken", "quantity": 500.0, "unit": "g", "category": "meatPoultry" },
+      { "id": "ing-002", "name": "Onion", "quantity": 1.5, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-003", "name": "Tomato", "quantity": 1.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Tamarind", "quantity": 1.5, "unit": "tbsp", "category": "oilsCondiments" },
+      { "id": "ing-005", "name": "Oil", "quantity": 1.5, "unit": "tbsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Saute onions until browned, then add chicken, tomatoes, and spices.",
+      "Add tamarind extract and simmer until the chicken is cooked through.",
+      "Reduce until the curry thickens and serve hot with rice."
+    ],
+    "tags": ["spicy", "tangy", "high-protein"],
+    "allergenTags": [],
+    "imageName": "kodi_pulusu",
+    "description": "A rustic Andhra chicken curry with tamarind, built for spicy dinners and hot rice."
+  },
+  {
+    "id": "vegetable-uthappam-tamil-nadu",
+    "name": "Vegetable Uthappam",
+    "localName": "உத்தப்பம்",
+    "region": "tamilNadu",
+    "mealType": "dinner",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 25,
+    "servings": 2,
+    "calories": 420,
+    "protein": 12.0,
+    "carbs": 68.0,
+    "fat": 10.0,
+    "fiber": 5.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Dosa Batter", "quantity": 2.5, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Onion", "quantity": 0.5, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-003", "name": "Tomato", "quantity": 0.5, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Capsicum", "quantity": 0.5, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-005", "name": "Oil", "quantity": 2.0, "unit": "tsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Pour thick dosa batter onto a hot tawa without spreading too thin.",
+      "Top generously with chopped vegetables and drizzle oil.",
+      "Cook covered until golden and serve with chutney."
+    ],
+    "tags": ["fermented", "vegetable-packed", "quick"],
+    "allergenTags": ["gluten"],
+    "imageName": "vegetable_uthappam",
+    "description": "A soft, thick Tamil uthappam topped with vegetables for an easy and satisfying dinner."
+  },
+  {
+    "id": "egg-kothu-parotta-telangana",
+    "name": "Egg Kothu Parotta",
+    "localName": null,
+    "region": "telangana",
+    "mealType": "dinner",
+    "dietType": "eggVegetarian",
+    "prepTimeMinutes": 30,
+    "servings": 2,
+    "calories": 700,
+    "protein": 24.0,
+    "carbs": 72.0,
+    "fat": 34.0,
+    "fiber": 4.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Parotta", "quantity": 4.0, "unit": "whole", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Eggs", "quantity": 3.0, "unit": "whole", "category": "dairyEggs" },
+      { "id": "ing-003", "name": "Onion", "quantity": 1.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Tomato", "quantity": 0.75, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-005", "name": "Oil", "quantity": 1.0, "unit": "tbsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Shred the cooked parottas into bite-sized strips.",
+      "Cook onion, tomato, and spices in oil, then scramble in the eggs.",
+      "Toss in the shredded parotta and stir until evenly coated."
+    ],
+    "tags": ["street-food", "hearty", "protein"],
+    "allergenTags": ["eggs", "gluten"],
+    "imageName": "egg_kothu_parotta",
+    "description": "A hearty chopped parotta stir-fry with eggs, spices, and a street-style finish."
+  },
+  {
+    "id": "adai-avial-tamil-nadu",
+    "name": "Adai with Avial",
+    "localName": null,
+    "region": "tamilNadu",
+    "mealType": "dinner",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 45,
+    "servings": 2,
+    "calories": 540,
+    "protein": 20.0,
+    "carbs": 68.0,
+    "fat": 18.0,
+    "fiber": 12.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Mixed Lentils", "quantity": 1.0, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-002", "name": "Red Chillies", "quantity": 3.0, "unit": "whole", "category": "spicesMasalas" },
+      { "id": "ing-003", "name": "Mixed Vegetables", "quantity": 2.0, "unit": "cup", "category": "vegetablesGreens" },
+      { "id": "ing-004", "name": "Curd", "quantity": 0.5, "unit": "cup", "category": "dairyEggs" },
+      { "id": "ing-005", "name": "Coconut", "quantity": 0.5, "unit": "cup", "category": "other" }
+    ],
+    "steps": [
+      "Soak and grind the lentils with chillies into a coarse batter for adai.",
+      "Cook the adai on a tawa until crisp outside and soft inside.",
+      "Simmer vegetables with coconut and curd to make avial and serve alongside."
+    ],
+    "tags": ["protein", "traditional", "fiber-rich"],
+    "allergenTags": ["dairy"],
+    "imageName": "adai_avial",
+    "description": "A traditional Tamil pairing of protein-rich lentil pancakes with a creamy mixed-vegetable avial."
+  },
+  {
+    "id": "sundal-tamil-nadu",
+    "name": "Chana Sundal",
+    "localName": "சுண்டல்",
+    "region": "tamilNadu",
+    "mealType": "snack",
+    "dietType": "vegan",
+    "prepTimeMinutes": 15,
+    "servings": 2,
+    "calories": 260,
+    "protein": 12.0,
+    "carbs": 34.0,
+    "fat": 8.0,
+    "fiber": 10.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Cooked Chickpeas", "quantity": 2.0, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-002", "name": "Fresh Coconut", "quantity": 2.0, "unit": "tbsp", "category": "other" },
+      { "id": "ing-003", "name": "Mustard Seeds", "quantity": 0.5, "unit": "tsp", "category": "spicesMasalas" },
+      { "id": "ing-004", "name": "Green Chillies", "quantity": 1.0, "unit": "whole", "category": "vegetablesGreens" },
+      { "id": "ing-005", "name": "Oil", "quantity": 1.0, "unit": "tsp", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Heat oil and crackle mustard seeds with chillies and curry leaves.",
+      "Add cooked chickpeas and saute briefly with salt.",
+      "Finish with fresh coconut and serve warm."
+    ],
+    "tags": ["protein", "festival", "quick"],
+    "allergenTags": [],
+    "imageName": "chana_sundal",
+    "description": "A quick Tamil snack of tempered chickpeas finished with coconut and curry leaves."
+  },
+  {
+    "id": "murukulu-telangana",
+    "name": "Murukulu",
+    "localName": null,
+    "region": "telangana",
+    "mealType": "snack",
+    "dietType": "vegetarian",
+    "prepTimeMinutes": 40,
+    "servings": 4,
+    "calories": 720,
+    "protein": 12.0,
+    "carbs": 84.0,
+    "fat": 36.0,
+    "fiber": 4.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Rice Flour", "quantity": 2.0, "unit": "cup", "category": "grainsFlours" },
+      { "id": "ing-002", "name": "Urad Dal Flour", "quantity": 0.25, "unit": "cup", "category": "lentilsLegumes" },
+      { "id": "ing-003", "name": "Butter", "quantity": 2.0, "unit": "tbsp", "category": "dairyEggs" },
+      { "id": "ing-004", "name": "Sesame Seeds", "quantity": 1.0, "unit": "tbsp", "category": "spicesMasalas" },
+      { "id": "ing-005", "name": "Oil", "quantity": 2.0, "unit": "cup", "category": "oilsCondiments" }
+    ],
+    "steps": [
+      "Mix the flours with butter, sesame seeds, salt, and enough water to form a soft dough.",
+      "Pipe spirals of dough through a murukku press onto parchment.",
+      "Deep fry until crisp and golden."
+    ],
+    "tags": ["crunchy", "festival", "savory"],
+    "allergenTags": ["dairy"],
+    "imageName": "murukulu",
+    "description": "A crunchy Telangana teatime snack with a crisp bite and classic rice-flour flavor."
+  },
+  {
+    "id": "masala-boiled-eggs-andhra",
+    "name": "Masala Boiled Eggs",
+    "localName": null,
+    "region": "andhraPradesh",
+    "mealType": "snack",
+    "dietType": "eggVegetarian",
+    "prepTimeMinutes": 15,
+    "servings": 2,
+    "calories": 220,
+    "protein": 14.0,
+    "carbs": 4.0,
+    "fat": 16.0,
+    "fiber": 1.0,
+    "ingredients": [
+      { "id": "ing-001", "name": "Eggs", "quantity": 4.0, "unit": "whole", "category": "dairyEggs" },
+      { "id": "ing-002", "name": "Red Chilli Powder", "quantity": 1.0, "unit": "tsp", "category": "spicesMasalas" },
+      { "id": "ing-003", "name": "Black Pepper", "quantity": 0.5, "unit": "tsp", "category": "spicesMasalas" },
+      { "id": "ing-004", "name": "Lemon Juice", "quantity": 1.0, "unit": "tbsp", "category": "oilsCondiments" },
+      { "id": "ing-005", "name": "Salt", "quantity": 0.25, "unit": "tsp", "category": "spicesMasalas" }
+    ],
+    "steps": [
+      "Boil and peel the eggs, then halve them.",
+      "Sprinkle with chilli powder, pepper, salt, and lemon juice.",
+      "Serve immediately as a protein-forward snack."
+    ],
+    "tags": ["high-protein", "quick", "low-carb"],
+    "allergenTags": ["eggs"],
+    "imageName": "masala_boiled_eggs",
+    "description": "A simple Andhra-style egg snack with chilli, pepper, and lemon for a sharp savory finish."
+  }
+]
